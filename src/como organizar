@@ -1,0 +1,14 @@
+
+
+
+
+
+
+Padrão State (mudar eventos individuais para classes expecificas que sao inteligentes)
+
+
+- Working.java             ← Estado: Trabalhando
+- Eating.java              ← Estado: Comendo
+- Sleeping.java            ← Estado: Dormindo
+- JucaFSM.java             ← Classe principal do Juca
+- Main.java                ← Executa a simulação
