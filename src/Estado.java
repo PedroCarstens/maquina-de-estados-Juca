@@ -1,6 +1,3 @@
-
-public enum Estado {
-    WORKING,
-    EATING,
-    SLEEPING
+public interface Estado {
+    void tick(JucaFSM juca);
 }
